@@ -13,5 +13,4 @@ pub fn main() !void {
 
 	_ = c;
 	_= inferred;
-
 }
